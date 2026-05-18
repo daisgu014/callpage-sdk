@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Test CallPage SDK</title>
+
+    <link rel="stylesheet" href="./dist/callpage-sdk.css" />
+  </head>
+
+  <body>
+    <h1>Website bên ngoài</h1>
+    <p>Trang này giả lập website khách hàng đang nhúng SDK.</p>
+
+    <script src="./dist/callpage-sdk.iife.js"></script>
+
+    <script>
+      window.CallPageSDK.init({
+        token: "abc123",
+        theme: "light"
+      });
+    </script>
+  </body>
+</html>
